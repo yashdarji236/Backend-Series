@@ -5,7 +5,7 @@ const authSlice = createSlice({
     initialState: {
         user: null,
         token: localStorage.getItem('authToken') || null,
-        loading: true,
+        loading: false,
         error: null,
     },
     reducers: {

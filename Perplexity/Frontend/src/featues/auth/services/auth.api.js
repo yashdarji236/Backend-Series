@@ -101,12 +101,12 @@ export const login = async ({ email, password }) => {
 }
 
 
-export const Getme = async () => {
+export const Getme = async (signal) => {
   try {
-    const res = await api.get('/api/auth/get-me');
+    const res = await api.get('/api/auth/get-me', { signal, timeout: 30000 });
     return { success: true, data: res.data };
   } catch (err) {
-    return { success: false, message: err.response?.data?.message || 'Failed to fetch user' };
+    return { success: false, status: err.response?.status, message: err.response?.data?.message || 'Failed to fetch user' };
   }
 }
 export const Logout = async () => {

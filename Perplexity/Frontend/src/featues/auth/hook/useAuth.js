@@ -1,6 +1,6 @@
 import { useDispatch } from 'react-redux'
-import { register, login, Getme } from '../services/auth.api'
-import { setUser, setLoading, setError } from '../auth.slice'
+import { register, login, Logout } from '../services/auth.api'
+import { setUser, setLoading, setError, logout } from '../auth.slice'
 
 
 export function useAuth() {
@@ -38,27 +38,12 @@ export function useAuth() {
             dispatch(setLoading(false))
         }
     }
-    async function fetchCurrentUser() {
-        try {
-            dispatch(setLoading(true))
-            const data = await Getme()
-            if (data.success) {
-                dispatch(setUser(data.data.user))
-            }
-            return data
-        } catch (err) {
-            dispatch(setError(err.message ? err.message : 'Failed to fetch user'))
-            return { success: false, message: err.message || 'Failed to fetch user' }
-        } finally {
-            dispatch(setLoading(false))
-        }
-    }
     async function logoutUser() {
         try {
             dispatch(setLoading(true))
             const data = await Logout()
             if (data.success) {
-                dispatch(setUser(null))
+                dispatch(logout())
             }
             return data
         } catch (err) {
@@ -69,5 +54,5 @@ export function useAuth() {
             dispatch(setLoading(false))
         }
     }
-    return { registerUser, loginUser, fetchCurrentUser, logoutUser }
+    return { registerUser, loginUser, logoutUser }
 }

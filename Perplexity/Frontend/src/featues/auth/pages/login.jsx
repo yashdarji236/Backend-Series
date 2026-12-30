@@ -6,10 +6,10 @@ import { useSelector } from 'react-redux';
 import logoImg from '../../../assets/logo.png';
 
 export const slides = [
-  { url: 'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=1400&q=90', mood: 'Ask Anything', sub: 'Real answers, not just links' },
-  { url: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1400&q=90', mood: 'Know Instantly', sub: 'AI-powered search with cited sources' },
-  { url: 'https://images.unsplash.com/photo-1655720828018-edd2daec9349?w=1400&q=90', mood: 'Explore Deeper', sub: 'Follow-up questions, no context lost' },
-  { url: 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=1400&q=90', mood: 'Research Smarter', sub: 'Sources verified, ideas synthesized' },
+  { url: 'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?auto=format&w=1200&q=75', mood: 'Ask Anything', sub: 'Real answers, not just links' },
+  { url: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&w=1200&q=75', mood: 'Know Instantly', sub: 'AI-powered search with cited sources' },
+  { url: 'https://images.unsplash.com/photo-1655720828018-edd2daec9349?auto=format&w=1200&q=75', mood: 'Explore Deeper', sub: 'Follow-up questions, no context lost' },
+  { url: 'https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&w=1200&q=75', mood: 'Research Smarter', sub: 'Sources verified, ideas synthesized' },
 ];
 
 const GlobalStyle = () => (

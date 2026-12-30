@@ -5,7 +5,6 @@ import { VerifyEmailController } from '../controller/user.controller.js'
 import { LoginController , GetmeController , resendEmail , LogoutController} from '../controller/user.controller.js'
 import { loginValidator } from '../config/validate/auth.Validate.js'
 import { authMiddleware } from '../middleware/auth.middleware.js'
-import { Auth } from 'googleapis'
 const AuthRoute = express.Router()
 
 AuthRoute.post('/register' , registerValidator , RegisterController)
